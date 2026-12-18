@@ -1,0 +1,6 @@
+qdrant-client
+google-genai
+python-dotenv
+pymupdf
+python-docx
+tiktoken
